@@ -1,1 +1,1 @@
-This is home page for iBSTools wiki.
+This is Home page for iBSTools.
