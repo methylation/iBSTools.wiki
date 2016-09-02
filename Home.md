@@ -10,4 +10,5 @@ iBSTools is developed by Jianzhong Su and Xinyu Wang.
 * pattern
 * refpattern
 * dmr
+
 ###[REALEASE HISTORY](https://github.com/methylation/iBSTools/wiki/REALEASE-HISTORY)
