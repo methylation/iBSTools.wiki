@@ -2,7 +2,7 @@ Welcome to the iBSTools wiki!
 
 iBSTools is unpublished.
 
-iBSTools is developed by Jianzhong Su and Xinyu Wang.
+iBSTools is developed by Jianzhong Su(jianzhongsu82@gmail.com) and Xinyu Wang(wangxinyuhs@126.com).
 
 
 ###Manual
