@@ -9,8 +9,15 @@
 3. TCGA.
 4. user custom.
 
-###parameters
+---
+###Parameters 
+* **-t,--type:** input methylation type. Must be one of "bismark", "bsmap", "TCGA" or "custom". Default: custom. [REQUIRED]
+* **-n,--name:** The sample name. like H1, IMR90 and so on. [REQUIRED]
+* **-i,--infile:** The input methy file. [REQUIRED]
+* **-r,--reference:** The path of reference genome.[REQUIRED]
+* **-o,--outdir:** The output directory.[REQUIRED]
 
+---
 ###1. bismark
 You can use the following command covert ".cov" into ".wig". 
 ```
