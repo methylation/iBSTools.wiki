@@ -27,13 +27,12 @@ variableStep chrom=chr1
 EXAMPLE:
 ```
 pattern -i H1_wig/ -o H1_pattern/ -n H1
-get methylation patterns from "H1_wig/".
+#get methylation patterns from "H1_wig/".
 ```
 
 ```
 pattern -hs_string 6,4,4 -indir IMR90_wig/ -outdir IMR90_pattern/
-get methylation patterns from "IMR90_wig/".The hotspot threshold for methylation is 6,the hotspot threshold for 
-unmethylation is 4,and the hotspot threshold for semi-methylation is 4.
+#get methylation patterns from "IMR90_wig/".The hotspot threshold for methylation is 6,the hotspot threshold for  unmethylation is 4,and the hotspot threshold for semi-methylation is 4.
 ```
 
 the output will like this(chr1.bed):
