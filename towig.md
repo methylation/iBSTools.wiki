@@ -1,4 +1,5 @@
 **towig** is a tool which help you convert mutiple methylation level file into uniform wiggle format(.wig). Wiggle format could be used to visualize on UCSC or IGV.
+
 More detail information about wiggle format see in [UCSC Genome Browser: Wiggle Track Format (WIG)](http://genome.ucsc.edu/goldenPath/help/wiggle.html).
 
 **towig** provides four types of inputs.
